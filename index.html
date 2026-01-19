@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas Belum Selesai</title>
+    <style>
+        /* 1. Global Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            /* Gradasi Biru ke Ungu Modern */
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); /* Biru Cerah */
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); /* Ungu Deep */
+            padding: 20px;
+        }
+
+        /* 2. Main Layout Container */
+        .container {
+            text-align: center;
+            width: 100%;
+            max-width: 550px;
+        }
+
+        /* 3. Image Box Style */
+        .image-box {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            border: 4px solid #ffffff;
+            border-radius: 15px;
+            
+            /* Background Image Handling */
+            background-image: url('notFound.jpeg'); /* Pastikan file adalah .png */
+            background-size: cover;    /* Gambar menutupi seluruh area box */
+            background-position: center;
+            background-repeat: no-repeat;
+            
+            /* Efek Modern */
+            background-color: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+            margin-bottom: 25px;
+            transition: transform 0.3s ease;
+        }
+
+        /* Sedikit efek hover untuk kesan interaktif */
+        .image-box:hover {
+            transform: translateY(-5px);
+        }
+
+        /* 4. Text Styling */
+        .status-text {
+            color: #ffffff;
+            font-size: clamp(1.2rem, 5vw, 2rem); /* Font otomatis mengecil di layar kecil */
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            text-shadow: 2px 4px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        /* 5. Mobile Adjustments (Optional karena sudah pakai clamp & aspect-ratio) */
+        @media (max-width: 480px) {
+            .image-box {
+                border-width: 3px;
+                margin-bottom: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="image-box"></div>
+
+        <h2 class="status-text">TUGAS YANG INI BELUM</h2>
+    </div>
+
+</body>
+</html>
